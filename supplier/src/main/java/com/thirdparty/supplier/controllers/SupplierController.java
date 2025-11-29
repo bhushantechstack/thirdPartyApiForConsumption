@@ -11,6 +11,7 @@ import org.springframework.web.bind.annotation.RestController;
 public class SupplierController {
     @GetMapping("/list")
     public List<String> getSuppliers() {
+        System.out.println("Fetching supplier list");
         return List.of(
             "Samsung Electronics", "LG Corporation", "Sony Pictures", "Panasonic", "Philips",
             "Whirlpool", "Electrolux", "Bosch", "Siemens", "Arçelik",
